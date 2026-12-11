@@ -41,18 +41,18 @@ Total: **33,444** lines of code across **486** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 500 · **Open PRs**: 33 · **Closed issues**: 496 · **Open issues**: 71 · **Commits**: 929
+- **Releases**: 64 · **Merged PRs**: 500 · **Open PRs**: 34 · **Closed issues**: 496 · **Open issues**: 71 · **Commits**: 929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 9 | 0 | 6 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 19 | 0 | 9 | 0 |
-| 90d | 2026-09-11 | 1 | 11 | 23 | 0 | 12 | 21 |
-| last180d | 2026-06-13 | 1 | 17 | 26 | 5 | 17 | 21 |
-| 360d | 2025-12-15 | 6 | 51 | 26 | 17 | 25 | 74 |
-| last720d | 2024-12-20 | 10 | 94 | 27 | 55 | 43 | 129 |
+| 30d | 2026-11-11 | 0 | 0 | 10 | 0 | 5 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 20 | 0 | 8 | 0 |
+| 90d | 2026-09-12 | 1 | 11 | 24 | 0 | 11 | 21 |
+| last180d | 2026-06-14 | 1 | 17 | 27 | 5 | 17 | 21 |
+| 360d | 2025-12-16 | 6 | 51 | 27 | 17 | 25 | 74 |
+| last720d | 2024-12-21 | 10 | 94 | 28 | 55 | 43 | 129 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for StyLua lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:55:44Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:51:02Z._

@@ -14,13 +14,13 @@ x install StyLua
 
 ## Code insight
 
-Total: **33,746** lines of code across **488** files in the top 5 languages.
+Total: **33,482** lines of code across **489** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,335 | 659 | 1,971 | 38 |
-| Json | 8,948 | 0 | 0 | 10 |
-| Lua | 7,076 | 1,041 | 993 | 428 |
+| Rust | 16,505 | 663 | 1,993 | 38 |
+| Json | 8,502 | 0 | 0 | 10 |
+| Lua | 7,088 | 1,041 | 993 | 429 |
 | TypeScript | 814 | 24 | 101 | 8 |
 | JavaScript | 431 | 18 | 63 | 4 |
 
@@ -32,27 +32,27 @@ Total: **33,746** lines of code across **488** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.6.0` (2026-10-10)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 2,373 · **Forks**: 136 · **Open issues**: 568 · **Contributors**: 54
+- **Stars**: 2,374 · **Forks**: 136 · **Open issues**: 568 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 506 · **Open PRs**: 32 · **Closed issues**: 496 · **Open issues**: 72 · **Commits**: 935
+- **Releases**: 64 · **Merged PRs**: 516 · **Open PRs**: 22 · **Closed issues**: 501 · **Open issues**: 67 · **Commits**: 945
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 6 | 8 | 0 | 5 | 6 |
-| last60d | 2026-10-13 | 0 | 6 | 18 | 0 | 9 | 6 |
-| 90d | 2026-09-13 | 1 | 16 | 22 | 0 | 12 | 27 |
-| last180d | 2026-06-15 | 1 | 23 | 25 | 5 | 18 | 27 |
-| 360d | 2025-12-17 | 6 | 57 | 25 | 17 | 26 | 80 |
-| last720d | 2024-12-22 | 10 | 100 | 26 | 55 | 44 | 135 |
+| 30d | 2026-11-13 | 0 | 10 | 4 | 3 | 2 | 16 |
+| last60d | 2026-10-14 | 0 | 16 | 8 | 3 | 5 | 16 |
+| 90d | 2026-09-14 | 1 | 26 | 12 | 4 | 8 | 37 |
+| last180d | 2026-06-16 | 1 | 33 | 15 | 9 | 14 | 37 |
+| 360d | 2025-12-18 | 6 | 67 | 15 | 20 | 21 | 90 |
+| last720d | 2024-12-23 | 10 | 110 | 16 | 59 | 39 | 145 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for StyLua lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:11Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:26:01Z._
